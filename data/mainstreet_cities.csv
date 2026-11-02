@@ -1,61 +1,61 @@
 slug,city,state,total_active,over20,over30,share20,share30,as_of
-denver-co,Denver,CO,190341,15885,5200,8.3,2.7,2026-10-02
-colorado-springs-co,Colorado Springs,CO,73079,7689,2374,10.5,3.2,2026-10-02
-aurora-co,Aurora,CO,42292,3171,1008,7.5,2.4,2026-10-02
-boulder-co,Boulder,CO,30198,4282,1385,14.2,4.6,2026-10-02
-fort-collins-co,Fort Collins,CO,27558,3769,1108,13.7,4.0,2026-10-02
-littleton-co,Littleton,CO,25707,3639,1044,14.2,4.1,2026-10-02
-lakewood-co,Lakewood,CO,19997,2674,950,13.4,4.8,2026-10-02
-centennial-co,Centennial,CO,17418,2446,716,14.0,4.1,2026-10-02
-arvada-co,Arvada,CO,16633,1871,569,11.2,3.4,2026-10-02
-longmont-co,Longmont,CO,16299,2277,642,14.0,3.9,2026-10-02
-englewood-co,Englewood,CO,15748,2530,910,16.1,5.8,2026-10-02
-parker-co,Parker,CO,15496,1576,384,10.2,2.5,2026-10-02
-grand-junction-co,Grand Junction,CO,14547,2460,823,16.9,5.7,2026-10-02
-castle-rock-co,Castle Rock,CO,13393,1254,312,9.4,2.3,2026-10-02
-loveland-co,Loveland,CO,12635,1799,558,14.2,4.4,2026-10-02
-greenwood-village-co,Greenwood Village,CO,11794,1922,571,16.3,4.8,2026-10-02
-broomfield-co,Broomfield,CO,11676,1280,360,11.0,3.1,2026-10-02
-thornton-co,Thornton,CO,11356,709,186,6.2,1.6,2026-10-02
-pueblo-co,Pueblo,CO,11122,1644,696,14.8,6.3,2026-10-02
-highlands-ranch-co,Highlands Ranch,CO,11083,1172,226,10.6,2.0,2026-10-02
-golden-co,Golden,CO,11004,1621,561,14.7,5.1,2026-10-02
-greeley-co,Greeley,CO,10793,1580,577,14.6,5.3,2026-10-02
-westminster-co,Westminster,CO,9836,1479,507,15.0,5.2,2026-10-02
-durango-co,Durango,CO,8122,1401,417,17.2,5.1,2026-10-02
-brighton-co,Brighton,CO,6925,725,206,10.5,3.0,2026-10-02
-commerce-city-co,Commerce City,CO,6852,463,183,6.8,2.7,2026-10-02
-windsor-co,Windsor,CO,6611,657,135,9.9,2.0,2026-10-02
-aspen-co,Aspen,CO,6188,1191,423,19.2,6.8,2026-10-02
-steamboat-springs-co,Steamboat Springs,CO,5929,1092,344,18.4,5.8,2026-10-02
-montrose-co,Montrose,CO,5612,925,273,16.5,4.9,2026-10-02
-lafayette-co,Lafayette,CO,5596,636,172,11.4,3.1,2026-10-02
-evergreen-co,Evergreen,CO,5461,815,265,14.9,4.9,2026-10-02
-wheat-ridge-co,Wheat Ridge,CO,5383,749,281,13.9,5.2,2026-10-02
-erie-co,Erie,CO,5185,441,106,8.5,2.0,2026-10-02
-monument-co,Monument,CO,5004,482,114,9.6,2.3,2026-10-02
-louisville-co,Louisville,CO,4621,693,198,15.0,4.3,2026-10-02
-carbondale-co,Carbondale,CO,4069,680,189,16.7,4.6,2026-10-02
-peyton-co,Peyton,CO,3646,221,55,6.1,1.5,2026-10-02
-lone-tree-co,Lone Tree,CO,3645,441,91,12.1,2.5,2026-10-02
-glenwood-springs-co,Glenwood Springs,CO,3620,753,278,20.8,7.7,2026-10-02
-breckenridge-co,Breckenridge,CO,3381,615,226,18.2,6.7,2026-10-02
-avon-co,Avon,CO,3140,596,243,19.0,7.7,2026-10-02
-berthoud-co,Berthoud,CO,3072,453,123,14.7,4.0,2026-10-02
-northglenn-co,Northglenn,CO,2909,211,73,7.3,2.5,2026-10-02
-salida-co,Salida,CO,2875,351,102,12.2,3.5,2026-10-02
-edwards-co,Edwards,CO,2823,544,174,19.3,6.2,2026-10-02
-elizabeth-co,Elizabeth,CO,2682,308,81,11.5,3.0,2026-10-02
-johnstown-co,Johnstown,CO,2548,222,75,8.7,2.9,2026-10-02
-pagosa-springs-co,Pagosa Springs,CO,2506,357,115,14.2,4.6,2026-10-02
-morrison-co,Morrison,CO,2492,329,113,13.2,4.5,2026-10-02
-castle-pines-co,Castle Pines,CO,2486,241,44,9.7,1.8,2026-10-02
-vail-co,Vail,CO,2482,528,239,21.3,9.6,2026-10-02
-canon-city-co,Canon City,CO,2459,397,149,16.1,6.1,2026-10-02
-telluride-co,Telluride,CO,2389,538,170,22.5,7.1,2026-10-02
-basalt-co,Basalt,CO,2176,468,164,21.5,7.5,2026-10-02
-woodland-park-co,Woodland Park,CO,2105,281,96,13.3,4.6,2026-10-02
-estes-park-co,Estes Park,CO,2081,458,180,22.0,8.6,2026-10-02
-superior-co,Superior,CO,2079,186,25,8.9,1.2,2026-10-02
-gunnison-co,Gunnison,CO,2030,397,152,19.6,7.5,2026-10-02
-eagle-co,Eagle,CO,1970,338,86,17.2,4.4,2026-10-02
+denver-co,Denver,CO,191588,15939,5224,8.3,2.7,2026-11-02
+colorado-springs-co,Colorado Springs,CO,73315,7687,2382,10.5,3.2,2026-11-02
+aurora-co,Aurora,CO,42486,3163,1007,7.4,2.4,2026-11-02
+boulder-co,Boulder,CO,30017,4266,1379,14.2,4.6,2026-11-02
+fort-collins-co,Fort Collins,CO,27578,3777,1110,13.7,4.0,2026-11-02
+littleton-co,Littleton,CO,25634,3620,1049,14.1,4.1,2026-11-02
+lakewood-co,Lakewood,CO,19936,2672,948,13.4,4.8,2026-11-02
+centennial-co,Centennial,CO,17495,2453,717,14.0,4.1,2026-11-02
+arvada-co,Arvada,CO,16612,1884,568,11.3,3.4,2026-11-02
+longmont-co,Longmont,CO,16237,2289,654,14.1,4.0,2026-11-02
+englewood-co,Englewood,CO,15752,2533,913,16.1,5.8,2026-11-02
+parker-co,Parker,CO,15537,1586,391,10.2,2.5,2026-11-02
+grand-junction-co,Grand Junction,CO,14609,2460,820,16.8,5.6,2026-11-02
+castle-rock-co,Castle Rock,CO,13364,1257,318,9.4,2.4,2026-11-02
+loveland-co,Loveland,CO,12641,1803,559,14.3,4.4,2026-11-02
+greenwood-village-co,Greenwood Village,CO,11831,1920,577,16.2,4.9,2026-11-02
+broomfield-co,Broomfield,CO,11660,1287,357,11.0,3.1,2026-11-02
+thornton-co,Thornton,CO,11349,709,185,6.2,1.6,2026-11-02
+pueblo-co,Pueblo,CO,11121,1638,689,14.7,6.2,2026-11-02
+highlands-ranch-co,Highlands Ranch,CO,11077,1181,229,10.7,2.1,2026-11-02
+golden-co,Golden,CO,10995,1633,558,14.9,5.1,2026-11-02
+greeley-co,Greeley,CO,10852,1587,575,14.6,5.3,2026-11-02
+westminster-co,Westminster,CO,9843,1479,508,15.0,5.2,2026-11-02
+durango-co,Durango,CO,8128,1400,425,17.2,5.2,2026-11-02
+brighton-co,Brighton,CO,6916,712,203,10.3,2.9,2026-11-02
+commerce-city-co,Commerce City,CO,6878,472,183,6.9,2.7,2026-11-02
+windsor-co,Windsor,CO,6604,659,136,10.0,2.1,2026-11-02
+aspen-co,Aspen,CO,6180,1195,424,19.3,6.9,2026-11-02
+steamboat-springs-co,Steamboat Springs,CO,5942,1115,349,18.8,5.9,2026-11-02
+montrose-co,Montrose,CO,5663,931,273,16.4,4.8,2026-11-02
+lafayette-co,Lafayette,CO,5609,651,176,11.6,3.1,2026-11-02
+evergreen-co,Evergreen,CO,5449,816,263,15.0,4.8,2026-11-02
+wheat-ridge-co,Wheat Ridge,CO,5374,750,282,14.0,5.2,2026-11-02
+erie-co,Erie,CO,5183,444,105,8.6,2.0,2026-11-02
+monument-co,Monument,CO,4990,484,116,9.7,2.3,2026-11-02
+louisville-co,Louisville,CO,4633,699,201,15.1,4.3,2026-11-02
+carbondale-co,Carbondale,CO,4081,684,191,16.8,4.7,2026-11-02
+peyton-co,Peyton,CO,3649,220,54,6.0,1.5,2026-11-02
+lone-tree-co,Lone Tree,CO,3644,442,94,12.1,2.6,2026-11-02
+glenwood-springs-co,Glenwood Springs,CO,3613,749,276,20.7,7.6,2026-11-02
+breckenridge-co,Breckenridge,CO,3391,620,226,18.3,6.7,2026-11-02
+avon-co,Avon,CO,3185,604,246,19.0,7.7,2026-11-02
+berthoud-co,Berthoud,CO,3057,449,121,14.7,4.0,2026-11-02
+northglenn-co,Northglenn,CO,2911,215,73,7.4,2.5,2026-11-02
+salida-co,Salida,CO,2877,355,104,12.3,3.6,2026-11-02
+edwards-co,Edwards,CO,2811,548,180,19.5,6.4,2026-11-02
+elizabeth-co,Elizabeth,CO,2695,307,79,11.4,2.9,2026-11-02
+johnstown-co,Johnstown,CO,2558,227,76,8.9,3.0,2026-11-02
+pagosa-springs-co,Pagosa Springs,CO,2516,359,112,14.3,4.5,2026-11-02
+morrison-co,Morrison,CO,2500,332,113,13.3,4.5,2026-11-02
+castle-pines-co,Castle Pines,CO,2492,244,44,9.8,1.8,2026-11-02
+vail-co,Vail,CO,2466,525,240,21.3,9.7,2026-11-02
+canon-city-co,Canon City,CO,2456,393,148,16.0,6.0,2026-11-02
+telluride-co,Telluride,CO,2383,536,172,22.5,7.2,2026-11-02
+basalt-co,Basalt,CO,2175,474,166,21.8,7.6,2026-11-02
+woodland-park-co,Woodland Park,CO,2110,281,95,13.3,4.5,2026-11-02
+superior-co,Superior,CO,2079,185,26,8.9,1.3,2026-11-02
+estes-park-co,Estes Park,CO,2075,457,182,22.0,8.8,2026-11-02
+gunnison-co,Gunnison,CO,2031,400,154,19.7,7.6,2026-11-02
+fort-lupton-co,Fort Lupton,CO,1973,219,79,11.1,4.0,2026-11-02
